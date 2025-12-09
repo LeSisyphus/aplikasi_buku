@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="500.0" prefWidth="700.0" spacing="20.0" 
+      style="-fx-background-color: #f8f9fa;" 
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="controller.DashboardController">
+   
+   <children>
+      <Label text="Halaman Dashboard" textFill="#333333">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+         <VBox.margin>
+            <Insets bottom="20.0" />
+         </VBox.margin>
+      </Label>
+
+      <Button mnemonicParsing="false" onAction="#handleMenuAkun" prefHeight="50.0" prefWidth="300.0" text="Akun CRUD">
+         <font>
+            <Font size="16.0" />
+         </font>
+         <style>
+            -fx-background-color: #e0e0e0; 
+            -fx-border-color: #cccccc; 
+            -fx-background-radius: 5; 
+            -fx-border-radius: 5;
+         </style>
+      </Button>
+      
+      <Button mnemonicParsing="false" onAction="#handleMenuPelanggan" prefHeight="50.0" prefWidth="300.0" text="Pelanggan CRUD">
+         <font>
+            <Font size="16.0" />
+         </font>
+         <style>
+            -fx-background-color: #e0e0e0; 
+            -fx-border-color: #cccccc; 
+            -fx-background-radius: 5; 
+            -fx-border-radius: 5;
+         </style>
+      </Button>
+      
+      <Button mnemonicParsing="false" onAction="#handleMenuBarang" prefHeight="50.0" prefWidth="300.0" text="Barang CRUD">
+         <font>
+            <Font size="16.0" />
+         </font>
+         <style>
+            -fx-background-color: #e0e0e0; 
+            -fx-border-color: #cccccc; 
+            -fx-background-radius: 5; 
+            -fx-border-radius: 5;
+         </style>
+      </Button>
+      
+      <Button mnemonicParsing="false" onAction="#handleMenuTransaksi" prefHeight="50.0" prefWidth="300.0" text="Transaksi CRUD">
+         <font>
+            <Font size="16.0" />
+         </font>
+         <style>
+            -fx-background-color: #e0e0e0; 
+            -fx-border-color: #cccccc; 
+            -fx-background-radius: 5; 
+            -fx-border-radius: 5;
+         </style>
+      </Button>
+      
+      <Button mnemonicParsing="false" onAction="#handleLogout" prefHeight="40.0" prefWidth="150.0" text="Logout">
+         <VBox.margin>
+            <Insets top="30.0" />
+         </VBox.margin>
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+         <style>
+            -fx-background-color: white; 
+            -fx-border-color: #000000; 
+            -fx-border-radius: 5; 
+            -fx-cursor: hand;
+         </style>
+      </Button>
+   </children>
+   
+   <padding>
+      <Insets bottom="50.0" left="50.0" right="50.0" top="50.0" />
+   </padding>
+</VBox>
